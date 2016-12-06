@@ -1,5 +1,3 @@
-TO BE UPDATED
-
 Welcome to the COMPILER wiki! This is where I will update my code and stuff.
 
 Version 1.0.0 release notes:
