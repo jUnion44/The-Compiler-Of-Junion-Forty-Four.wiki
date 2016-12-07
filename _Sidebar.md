@@ -1,1 +1,1 @@
-Feel free to leave feedback!
+To view the pages, click on "pages"
