@@ -1,5 +1,3 @@
-Welcome to the COMPILER wiki! This is where I will update my code and stuff.
-
 Version 1.0.0 release notes:
 There will be the following commands in the compiler. So far, you can only run it in its command form. In the future, you will be able to create your own files and run those.
 
