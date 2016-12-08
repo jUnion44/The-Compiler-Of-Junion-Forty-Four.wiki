@@ -39,3 +39,11 @@ FUNCTIONS - Displays a list of the above commands.
 DEL variable - Deletes variable from the program making it unusable.
 
 Pretty much all I did was fix DEL.
+
+Also. Here is some info on the global variable.
+
+The global variable is a built-in variable that works independently from the rest of the variables.
+
+It updates with select functions.
+
+It default value is None. It will not work with any functions unless defined by a function. An example is LOAD.
